@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+pyautogui
+numpy
+pycaw
+comtypes
+screen-brightness-control
+pyttsx3
+SpeechRecognition
+PyAudio
+Pillow
